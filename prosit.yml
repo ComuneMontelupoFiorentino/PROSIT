@@ -92,7 +92,7 @@ componenti:
   imap-sync:
     descrizione: lettura della casella delle manomissioni (IMAP) verso PostgreSQL
     repository: https://github.com/ComuneMontelupoFiorentino/IMAP-extract-body-mail2pg   # privato
-    ref: ef77768655275fee407fbeb1c1292b443595f565   # versione in esercizio (correzioni di sicurezza in PR #1-#4)
+    ref: 129cef89d0674996e4b8a1b59aa2e26a88fd96d1   # versione 1.1.0
     installazione: /usr/local/bin/prosit/IMAP-extract-body-mail2pg, cron ogni 15 minuti con PHP 8.3 (estensione imap)
     dipende_da: [postgresql]
 
